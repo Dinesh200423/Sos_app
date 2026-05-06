@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "551705296285",
+    "project_id": "sos-assist-app",
+    "storage_bucket": "sos-assist-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:551705296285:android:5b28b2092cb206991ac374",
+        "android_client_info": {
+          "package_name": "com.dinesh.sos_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBG5Z3utRo6uomyKpHypGtkADAcy_J2bFg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:551705296285:android:99b9d926719f4a681ac374",
+        "android_client_info": {
+          "package_name": "com.example.sos_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBG5Z3utRo6uomyKpHypGtkADAcy_J2bFg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
